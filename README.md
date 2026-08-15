@@ -27,11 +27,12 @@ One of the key features of StudySync AI is its **complete email-based password r
 
 ### 🔐 Login & Password Recovery
 
-![Login](screenshots/login%20with%20password%20reset%20link%20in%20email/Screenshot%202026-08-15%20074454.png)
+![Login](screenshots/login%20with%20password%20reset%20link%20in%20email/Screenshot%202026-08-15%20090652.png)
 
-![Password Reset Email](screenshots/login%20with%20password%20reset%20link%20in%20email/Screenshot%202026-08-15%20090652.png)
+![Password Reset Email](screenshots/login%20with%20password%20reset%20link%20in%20email/Screenshot%202026-08-15%20091649.png)
 
-![Reset Password](screenshots/login%20with%20password%20reset%20link%20in%20email/Screenshot%202026-08-15%20091649.png)
+
+![Reset Password](screenshots/login%20with%20password%20reset%20link%20in%20email/Screenshot%202026-08-15%20074454.png)
 
 ### 📊 Dashboard
 
